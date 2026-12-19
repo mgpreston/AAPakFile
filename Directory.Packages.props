@@ -3,8 +3,8 @@
     <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
   </PropertyGroup>
   <ItemGroup>
-    <PackageVersion Include="TUnit" Version="1.92.1" />
-    <PackageVersion Include="TUnit.Mocks" Version="1.92.1" />
+    <PackageVersion Include="TUnit" Version="1.95.8" />
+    <PackageVersion Include="TUnit.Mocks" Version="1.95.8" />
     <!-- Build tooling (CI only) -->
     <PackageVersion Include="Microsoft.SourceLink.GitHub" Version="10.0.405" />
   </ItemGroup>
